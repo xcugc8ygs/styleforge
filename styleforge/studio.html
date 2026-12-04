@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Estudio Interactivo de StyleForge: personaliza tu personaje original combinando peinados, prendas, calzado y paletas de color.">
+  <title>StyleForge | Estudio Interactivo OC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="brand-container">
+      <img src="https://placehold.co/80x80/1e293b/38bdf8?text=SF" alt="Logotipo oficial de StyleForge" title="Logo de StyleForge" width="80">
+      <div>
+        <h1>StyleForge</h1>
+        <p class="subtitle">Estudio Web Interactivo de Creación de Personajes y Moda</p>
+      </div>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="studio.html" class="active">Estudio OC</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="about.html">Sobre el Proyecto</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Estudio de Capas en Tiempo Real</h2>
+      <p>
+        Bienvenido al espacio de trabajo interactivo de StyleForge. Esta herramienta ha sido diseñada bajo los principios de ergonomía visual de los entornos de ilustración digital modernos, empleando una paleta neutra oscura que evita la fatiga ocular y permite evaluar con fidelidad el contraste cromático de cada atuendo. A través del panel de control lateral, puedes seleccionar diferentes piezas para el cabello, la parte superior (tops y chaquetas), la parte inferior (pantalones o faldas) y los accesorios, además de modificar el tono del fondo del lienzo o generar combinaciones aleatorias para desbloquear nuevas ideas creativas.
+      </p>
+      <p>
+        Cada cambio que realizas en el panel de selección actualiza instantáneamente el modelo base mediante manipulación directa del Modelo de Objetos del Documento (DOM) en JavaScript. Asimismo, hemos integrado persistencia de datos mediante la API <code>localStorage</code> del navegador web, lo que garantiza que puedas guardar la configuración actual de tu personaje y recuperarla en futuras sesiones sin perder tu progreso ni requerir registros complejos en servidores externos.
+      </p>
+    </section>
+
+    <section class="studio-workspace" aria-label="Área interactiva de creación de personajes">
+      <div class="canvas-panel" id="avatar-canvas">
+        <h3>Lienzo de Previsualización</h3>
+        <div class="character-stage" id="character-stage">
+          <div class="layer-base" id="layer-hair">Cabello: Corte Urbano Azul</div>
+          <div class="layer-base" id="layer-top">Top: Chaqueta Grunge Oscura</div>
+          <div class="layer-base" id="layer-bottom">Inferior: Pantalón Cargo Negro</div>
+          <div class="layer-base" id="layer-accessory">Accesorio: Cadenas Plateadas</div>
+        </div>
+        <p id="outfit-summary" class="status-badge">Conjunto actual: Estilo Urbano Grunge</p>
+      </div>
+
+      <div class="controls-panel">
+        <h3>Panel de Personalización</h3>
+
+        <div class="control-group">
+          <label for="select-hair">1. Estilo de Peinado:</label>
+          <select id="select-hair">
+            <option value="Corte Urbano Azul" data-color="#38bdf8">Corte Urbano Azul</option>
+            <option value="Melena Larga Plateada" data-color="#cbd5e1">Melena Larga Plateada</option>
+            <option value="Capas Desfiladas Naranja" data-color="#fb923c">Capas Desfiladas Naranja</option>
+            <option value="Recogido Minimalista Negro" data-color="#64748b">Recogido Minimalista Negro</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="select-top">2. Prenda Superior (Top / Chaqueta):</label>
+          <select id="select-top">
+            <option value="Chaqueta Grunge Oscura" data-color="#1e293b">Chaqueta Grunge Oscura</option>
+            <option value="Sudadera Oversize Celeste" data-color="#0284c7">Sudadera Oversize Celeste</option>
+            <option value="Camisa Formal Asimétrica" data-color="#475569">Camisa Formal Asimétrica</option>
+            <option value="Cazadora Techwear Carmesí" data-color="#be123c">Cazadora Techwear Carmesí</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="select-bottom">3. Prenda Inferior:</label>
+          <select id="select-bottom">
+            <option value="Pantalón Cargo Negro" data-color="#0f172a">Pantalón Cargo Negro</option>
+            <option value="Jeans Rectos Desgastados" data-color="#1d4ed8">Jeans Rectos Desgastados</option>
+            <option value="Falda Plisada Grafito" data-color="#334155">Falda Plisada Grafito</option>
+            <option value="Pantalón Sastre Gris" data-color="#52525b">Pantalón Sastre Gris</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="select-accessory">4. Accesorio Estético:</label>
+          <select id="select-accessory">
+            <option value="Cadenas Plateadas" data-color="#94a3b8">Cadenas Plateadas</option>
+            <option value="Audífonos de Estudio" data-color="#38bdf8">Audífonos de Estudio</option>
+            <option value="Gafas Rectangulares Retro" data-color="#f59e0b">Gafas Rectangulares Retro</option>
+            <option value="Sin Accesorios" data-color="#475569">Sin Accesorios</option>
+          </select>
+        </div>
+
+        <div class="button-row">
+          <button type="button" id="btn-random">Aleatorio</button>
+          <button type="button" id="btn-save">Guardar OC</button>
+          <button type="button" id="btn-load">Cargar OC</button>
+        </div>
+        <p id="feedback-msg" class="feedback-text" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <article>
+      <h2>Guía Técnica de Superposición y Exportación</h2>
+      <figure>
+        <img src="https://placehold.co/600x260/1e293b/e2e8f0?text=Diagrama+de+Capas+Z-Index" alt="Diagrama técnico de apilamiento de capas CSS" title="Estructura de capas CSS Grid y Z-Index" width="600">
+        <figcaption>Figura 2. Orden de apilamiento visual de componentes dentro del contenedor del personaje. Crédito de imagen: Diagrama propio vía Placehold.co (Licencia CC0).</figcaption>
+      </figure>
+      <p>
+        Para lograr que cada prenda respete las proporciones anatómicas del personaje base, la arquitectura del Estudio OC utiliza contenedores flexibles alineados mediante CSS Grid y controles de profundidad visual. Cuando el usuario presiona el botón de generación aleatoria, el motor ejecuta un algoritmo de selección uniforme que combina categorías contrastantes, fomentando la experimentación estética fuera de las zonas de confort habituales. Consulta más recomendaciones sobre usabilidad en interfaces creativas en <a href="https://www.nngroup.com/" target="_blank" rel="noopener noreferrer">Nielsen Norman Group</a>.
+      </p>
+    </article>
+
+    <aside class="references-box">
+      <h3>Referencias Bibliográficas y Recursos</h3>
+      <ul>
+        <li>Flanagan, D. (2020). <em>JavaScript: The Definitive Guide</em> (7.ª ed.). O'Reilly Media.</li>
+        <li>Nielsen Norman Group. (2025). <em>UI Design &amp; Usability Heuristics for Creative Web Apps</em>. Recuperado de <a href="https://www.nngroup.com/" target="_blank" rel="noopener noreferrer">https://www.nngroup.com/</a></li>
+      </ul>
+      <p><a href="#top">Volver arriba ↑</a></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Louis Canales | Universidad Interamericana de Puerto Rico, Recinto de Fajardo</p>
+    <p>Contacto institucional: <a href="mailto:louis.canales@fajardo.inter.edu">louis.canales@fajardo.inter.edu</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

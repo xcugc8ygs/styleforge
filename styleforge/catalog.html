@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de prendas, peinados y colecciones estéticas disponibles en StyleForge.">
+  <title>StyleForge | Catálogo de Prendas y Estilos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="brand-container">
+      <img src="https://placehold.co/80x80/1e293b/38bdf8?text=SF" alt="Logotipo oficial de StyleForge" title="Logo de StyleForge" width="80">
+      <div>
+        <h1>StyleForge</h1>
+        <p class="subtitle">Estudio Web Interactivo de Creación de Personajes y Moda</p>
+      </div>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="studio.html">Estudio OC</a></li>
+        <li><a href="catalog.html" class="active">Catálogo</a></li>
+        <li><a href="about.html">Sobre el Proyecto</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Catálogo Curado de Colecciones Estéticas</h2>
+      <p>
+        El catálogo de StyleForge organiza las piezas de vestimenta y accesorios en líneas temáticas diseñadas para facilitar la construcción coherente de personajes. Cada colección ha sido conceptualizada tomando como referencia corrientes contemporáneas de moda urbana, indumentaria funcional (techwear), estética grunge alternativa y sastrería minimalista. Al estructurar el guardarropa digital por categorías claras, los escritores y diseñadores pueden identificar rápidamente qué siluetas comunican mejor la personalidad, el origen socioeconómico o el rol narrativo de sus personajes originales.
+      </p>
+      <p>
+        Utiliza los filtros interactivos situados a continuación para explorar las piezas disponibles por categoría sin necesidad de recargar la página. Todas las prendas presentadas en este directorio están optimizadas para integrarse directamente dentro del lienzo del <a href="studio.html">Estudio OC</a>, manteniendo proporciones consistentes y paletas cromáticas equilibradas.
+      </p>
+
+      <div class="filter-bar" role="group" aria-label="Filtrar catálogo por categoría">
+        <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+        <button type="button" class="filter-btn" data-filter="tops">Tops y Chaquetas</button>
+        <button type="button" class="filter-btn" data-filter="bottoms">Pantalones y Faldas</button>
+        <button type="button" class="filter-btn" data-filter="accessories">Accesorios</button>
+      </div>
+    </section>
+
+    <section class="catalog-grid" id="catalog-grid">
+      <article class="catalog-card" data-category="tops">
+        <figure>
+          <img src="https://placehold.co/300x200/1e293b/38bdf8?text=Chaqueta+Grunge" alt="Chaqueta Grunge en capas con detalles metálicos" title="Chaqueta Grunge Oscura" width="300">
+          <figcaption>Figura 3. Chaqueta Grunge en capas. Crédito: Placehold.co (Licencia CC0).</figcaption>
+        </figure>
+        <h3>Chaqueta Grunge Oscura</h3>
+        <p>Prenda superior estructurada con cortes asimétricos y acabados en tonos carbón, ideal para personajes con perfiles rebeldes o musicales.</p>
+      </article>
+
+      <article class="catalog-card" data-category="tops">
+        <figure>
+          <img src="https://placehold.co/300x200/0284c7/ffffff?text=Sudadera+Celeste" alt="Sudadera oversize color azul celeste" title="Sudadera Oversize Celeste" width="300">
+          <figcaption>Figura 4. Sudadera Oversize Celeste. Crédito: Placehold.co (Licencia CC0).</figcaption>
+        </figure>
+        <h3>Sudadera Oversize Celeste</h3>
+        <p>Diseño holgado de caída suave en tono azul claro que aporta frescura visual y comodidad cotidiana a personajes urbanos.</p>
+      </article>
+
+      <article class="catalog-card" data-category="bottoms">
+        <figure>
+          <img src="https://placehold.co/300x200/0f172a/94a3b8?text=Cargo+Techwear" alt="Pantalón cargo utilitario color negro" title="Pantalón Cargo Negro" width="300">
+          <figcaption>Figura 5. Pantalón Cargo Utilitario. Crédito: Placehold.co (Licencia CC0).</figcaption>
+        </figure>
+        <h3>Pantalón Cargo Utilitario</h3>
+        <p>Pantalón táctico con múltiples bolsillos laterales y ajuste en los tobillos, pensado para escenarios de ciencia ficción o aventura.</p>
+      </article>
+
+      <article class="catalog-card" data-category="accessories">
+        <figure>
+          <img src="https://placehold.co/300x200/334155/e2e8f0?text=Cadenas+Plata" alt="Set de cadenas y anillos plateados" title="Accesorios Metálicos Plateados" width="300">
+          <figcaption>Figura 6. Cadenas y detalles plateados. Crédito: Placehold.co (Licencia CC0).</figcaption>
+        </figure>
+        <h3>Cadenas y Acentos Plateados</h3>
+        <p>Complementos metálicos de alto contraste que añaden puntos focales de brillo sobre prendas oscuras o monocromáticas.</p>
+      </article>
+    </section>
+
+    <aside class="references-box">
+      <h3>Referencias Bibliográficas y Recursos</h3>
+      <ul>
+        <li>Kawamura, Y. (2018). <em>Fashion-ology: An Introduction to Fashion Studies</em>. Bloomsbury Visual Arts.</li>
+        <li>CSS-Tricks. (2026). <em>A Complete Guide to CSS Grid Layout</em>. Recuperado de <a href="https://css-tricks.com/snippets/css/complete-guide-grid/" target="_blank" rel="noopener noreferrer">https://css-tricks.com/snippets/css/complete-guide-grid/</a></li>
+      </ul>
+      <p><a href="#top">Volver arriba ↑</a></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Louis Canales | Universidad Interamericana de Puerto Rico, Recinto de Fajardo</p>
+    <p>Contacto institucional: <a href="mailto:louis.canales@fajardo.inter.edu">louis.canales@fajardo.inter.edu</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

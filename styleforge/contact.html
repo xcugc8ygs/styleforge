@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de contacto y sugerencias de nuevas prendas para la comunidad de StyleForge.">
+  <title>StyleForge | Contacto y Sugerencias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="brand-container">
+      <img src="https://placehold.co/80x80/1e293b/38bdf8?text=SF" alt="Logotipo oficial de StyleForge" title="Logo de StyleForge" width="80">
+      <div>
+        <h1>StyleForge</h1>
+        <p class="subtitle">Estudio Web Interactivo de Creación de Personajes y Moda</p>
+      </div>
+    </div>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="studio.html">Estudio OC</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="about.html">Sobre el Proyecto</a></li>
+        <li><a href="contact.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Comunidad y Sugerencias de Diseño</h2>
+      <p>
+        En StyleForge creemos que las mejores herramientas creativas evolucionan gracias a la retroalimentación directa de quienes las utilizan diariamente. Si eres escritor, diseñador de personajes, jugador de rol o entusiasta de la moda digital y deseas proponer nuevas categorías de prendas, paletas de colores específicas o mejoras de usabilidad en el estudio interactivo, este espacio está dedicado a escuchar tus ideas.
+      </p>
+      <p>
+        Completa el formulario interactivo que se presenta a continuación. Nuestro sistema incorpora validación dinámica en tiempo real mediante JavaScript para verificar que todos los campos obligatorios contengan información válida antes de procesar tu solicitud. También puedes comunicarte directamente por correo electrónico institucional o explorar recursos adicionales sobre accesibilidad en formularios web en <a href="https://web.dev/learn/forms/" target="_blank" rel="noopener noreferrer">Google web.dev Forms</a>.
+      </p>
+    </section>
+
+    <section class="form-section">
+      <h2>Formulario de Sugerencias y Soporte</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="user-name">Nombre o seudónimo creativo:</label>
+          <input type="text" id="user-name" name="user-name" placeholder="Ej. Orion" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-email">Correo electrónico de contacto:</label>
+          <input type="email" id="user-email" name="user-email" placeholder="usuario@ejemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="user-role">Perfil principal de usuario:</label>
+          <select id="user-role" name="user-role">
+            <option value="escritor">Escritor / Creador de OCs</option>
+            <option value="rpg">Jugador de Rol (RPG)</option>
+            <option value="disenador">Diseñador de Moda / Concept Art</option>
+            <option value="otro">Otro perfil creativo</option>
+          </select>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>¿Qué estilo te gustaría ver en la próxima actualización?</legend>
+          <label class="radio-label"><input type="radio" name="style-vote" value="Cyberpunk / Techwear" checked> Cyberpunk / Techwear</label>
+          <label class="radio-label"><input type="radio" name="style-vote" value="Gótico / Victoriano"> Gótico / Victoriano</label>
+          <label class="radio-label"><input type="radio" name="style-vote" value="Streetwear Minimalista"> Streetwear Minimalista</label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="user-message">Descripción de tu propuesta o consulta:</label>
+          <textarea id="user-message" name="user-message" rows="4" placeholder="Escribe aquí los detalles de tu sugerencia..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="terms-check" required> Acepto que mi sugerencia sea evaluada para futuras actualizaciones del catálogo.
+          </label>
+        </div>
+
+        <button type="submit" class="btn-submit">Enviar Sugerencia</button>
+        <p id="form-result" class="feedback-text" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <article>
+      <h2>Compromiso con la Accesibilidad y Privacidad</h2>
+      <figure>
+        <img src="https://placehold.co/560x220/1e293b/e2e8f0?text=Soporte+Comunitario+StyleForge" alt="Ilustración de soporte y comunidad de creadores en StyleForge" title="Comunidad StyleForge" width="560">
+        <figcaption>Figura 8. Canal de comunicación directa con la comunidad de creadores. Crédito: Placehold.co (Licencia CC0).</figcaption>
+      </figure>
+      <p>
+        Respetamos la privacidad digital de nuestros usuarios: el uso de seudónimos está plenamente respaldado en toda la plataforma y ningún dato ingresado en el estudio o formulario se comercializa con terceros.
+      </p>
+    </article>
+
+    <aside class="references-box">
+      <h3>Referencias Bibliográficas y Recursos</h3>
+      <ul>
+        <li>Google Developers. (2026). <em>Learn Forms: Best Practices for Accessible Web Forms</em>. Recuperado de <a href="https://web.dev/learn/forms/" target="_blank" rel="noopener noreferrer">https://web.dev/learn/forms/</a></li>
+        <li>W3C Web Accessibility Initiative. (2026). <em>Forms Tutorial: Labeling Controls and Validation</em>. Recuperado de <a href="https://www.w3.org/WAI/tutorials/forms/" target="_blank" rel="noopener noreferrer">https://www.w3.org/WAI/tutorials/forms/</a></li>
+      </ul>
+      <p><a href="#top">Volver arriba ↑</a></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Louis Canales | Universidad Interamericana de Puerto Rico, Recinto de Fajardo</p>
+    <p>Contacto institucional: <a href="mailto:louis.canales@fajardo.inter.edu">louis.canales@fajardo.inter.edu</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
